@@ -32,4 +32,4 @@ Muskan Shaikh
 Aspiring Data Analyst
 ## Dashboard Preview
 
-![Blinkit Dashboard](YOUR-IMAGE-NAME.png)
+![Blinkit Sales Dashboard](Blinkit-Sales-Dashboard.png)
