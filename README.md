@@ -30,3 +30,6 @@ Dashboard screenshots are available in this repository.
 Muskan Shaikh
 
 Aspiring Data Analyst
+## Dashboard Preview
+
+![Blinkit Dashboard](YOUR-IMAGE-NAME.png)
